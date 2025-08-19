@@ -13,3 +13,8 @@ variable "aws_region" {
   default = ""
   type = string
 }
+variable "subnet_Name" {
+  description = "name of subnet"
+  default = ""
+  type = string
+}
